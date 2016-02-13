@@ -13,7 +13,8 @@ Het programma kan dynamisch uit een .csv file uitlezen welke items en bonussen e
 ###timeslots.csv
 Iedere regel is 1 tijdslot van 20 minuten. Zorg dat er genoeg zijn voor de duur van de avond.
 
-Het formaat is points;unit;points;unit etc... De unit is een MySQL "LIKE" query
+Het formaat is points;unit;points;unit etc... De unit is een MySQL "LIKE" query.
+Let dus op dat hetzelfde geturfde product als meerdere items gezien kan worden.
 
 * 5;%safari%
 * 5;%peach tree%
