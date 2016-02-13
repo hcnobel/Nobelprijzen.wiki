@@ -3,8 +3,9 @@
 ##Introductie
 Het project bestaat uit een mainWindow, en een beamerscherm. Het form van de mainWindow laat alle instellingen zien, en alle belangrijke code staat ook in dit bestand.
 Van het beamerscherm zijn twee varianten:
--IconBeamerWindow
--ScrollerBeamerWindow
+*  IconBeamerWindow
+*  ScrollerBeamerWindow
+
 Het verschil tussen deze twee zit hem in de visualisatie van de puntenstand. Hoewel de eerste een nettere representatie geeft, is het wel vereist dat alle deelnemers van te voren toegevoegd worden, met plaatje.
 Bij de andere variant kan iedereen meedoen, simpelweg door te turven.
 
